@@ -19,8 +19,8 @@ Register at `/register` using the `OWNER_EMAIL` address. To verify it locally, r
 ## Browser checks
 | Check | Result |
 |---|---|
-| Add, edit, delete show after refresh | |
-| No title shows an error, saves nothing | |
-| Signed-out visitor is asked to sign in | |
-| Non-owner is denied | |
-| Phone and desktop layouts usable | |
+| Add, edit, delete show after refresh | | ✓
+| No title shows an error, saves nothing | | ✓
+| Signed-out visitor is asked to sign in | | ✓
+| Non-owner is denied | | ✓
+| Phone and desktop layouts usable | | ✓
